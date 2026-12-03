@@ -11,5 +11,5 @@
 <a href="https://guns.lol/naturalharmoniaa">
  <img src="https://github.com/naturalharmoniaa/naturalharmoniaa/blob/c90a512a034aedb3e3a186fc59257b6bcc69a2b4/duo.png" width="100">
 
-<a href="https://naturalharmoniaa.atabook.org/">
+<a href="https://decomytree.net/t/Q3XJPs?view=2d">
  <img src="https://github.com/naturalharmoniaa/naturalharmoniaa/blob/c90a512a034aedb3e3a186fc59257b6bcc69a2b4/heart.png" width="100">
