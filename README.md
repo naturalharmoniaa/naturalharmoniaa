@@ -7,5 +7,9 @@
 <p align="center">
 <a href="https://naturalharmoniaa.atabook.org/">
  <img src="https://github.com/naturalharmoniaa/naturalharmoniaa/blob/c90a512a034aedb3e3a186fc59257b6bcc69a2b4/king.png" width="100">
+
+<a href="https://naturalharmoniaa.atabook.org/">
  <img src="https://github.com/naturalharmoniaa/naturalharmoniaa/blob/c90a512a034aedb3e3a186fc59257b6bcc69a2b4/duo.png" width="100">
+
+<a href="https://naturalharmoniaa.atabook.org/">
  <img src="https://github.com/naturalharmoniaa/naturalharmoniaa/blob/c90a512a034aedb3e3a186fc59257b6bcc69a2b4/heart.png" width="100">
