@@ -25,7 +25,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
   <sub><sub>chii kev izu nana yume</sub></sub>
   
   <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓸𝑡}}\textcolor{#FFBAB8}{\textsf{ℎ𝑒𝑟}}\textcolor{#FFECE3}{\textsf{ 𝓯𝑟𝑖}}\textcolor{#FFFFFF}{\textsf{𝑒𝑛𝑑𝑠}}$</sub>
-  <sub><sub>mikyii haru aoki irene mei vil xene infugue dr-vanta stariyuu</sub></sub>
+  <sub><sub>mikyii haru kenny aoki irene mei kyu miko rex luc lemonii vil xene infugue dr-vanta stariyuu</sub></sub>
   
 <td width="45%" valign="center">
 <p align="center">
