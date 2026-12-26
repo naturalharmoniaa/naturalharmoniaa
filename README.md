@@ -24,7 +24,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
   <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓼𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ 𝓂𝑒𝑛}}\textcolor{#FFFFFF}{\textsf{𝑡𝑖𝑜𝑛𝑠}}$</sub>
   <sub><sub>?</sub></sub>
   
-  <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{ot}}\textcolor{#FFBAB8}{\textsf{her}}\textcolor{#FFECE3}{\textsf{ fri}}\textcolor{#FFFFFF}{\textsf{ends}}$</sub>
+  <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓸𝑡}}\textcolor{#FFBAB8}{\textsf{ℎ𝑒𝑟}}\textcolor{#FFECE3}{\textsf{ 𝓯𝑟𝑖}}\textcolor{#FFFFFF}{\textsf{𝑒𝑛𝑑𝑠}}$</sub>
   <sub><sub>?</sub></sub>
   
 <td width="50%" valign="center">
