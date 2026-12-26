@@ -56,9 +56,13 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
 <img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
 <img src="https://user81994.na.imgto.link/public/20261226/d7fb7601154a2e9151241e9c-623.gif">
-  
+
+
+
+
+
 <td width="45%" align="center" valign="top">
-<img src="https://user81994.na.imgto.link/public/20261226/94525e88667999bc8d614ced-628.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/3caf412fa3f7d3d63b22ec33-625.avif">
 
   
 <td width="45%" valign="center">
@@ -67,7 +71,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
 
 <p align="center">
-<img src="https://user81994.na.imgto.link/public/20261226/3caf412fa3f7d3d63b22ec33-625.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/94525e88667999bc8d614ced-628.avif">
   
 </td>
 </tr>
