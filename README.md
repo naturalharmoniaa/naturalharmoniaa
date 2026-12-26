@@ -48,6 +48,9 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/68ebb21837be5b43baf4798b-612.avif">
 
+<p align="center">
+<img src="https://user81994.na.imgto.link/public/20261226/cd06b2119c8da8b7b0170b57-613.avif">
+
 </td>
 </tr>
 </table>
