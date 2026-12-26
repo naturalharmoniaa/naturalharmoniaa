@@ -37,7 +37,8 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
   
 <td width="45%" valign="center">
-hi
+<p align="center">
+$\textcolor{#FFA1A1}{\textsf{wor}}\textcolor{#FFBAB8}{\textsf{k in p}}\textcolor{#FFECE3}{\textsf{rogr}}\textcolor{#FFFFFF}{\textsf{ess.}}$
 
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/94525e88667999bc8d614ced-628.avif">
