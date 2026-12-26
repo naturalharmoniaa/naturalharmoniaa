@@ -29,14 +29,15 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 
 
 
-<td width="45%" align="center" valign="top">
+<td width="45%" align="center" valign="center">
 <img src="https://user81994.na.imgto.link/public/20261226/3caf412fa3f7d3d63b22ec33-625.avif">
 
-  
-<td width="45%" valign="center">
 <p align="center">
 $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
+  
+<td width="45%" valign="center">
+hi
 
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/94525e88667999bc8d614ced-628.avif">
