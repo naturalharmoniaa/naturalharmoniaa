@@ -12,10 +12,6 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=65&letterSpacing=1px&duration=3000&pause=1800&delay=300&color=FFA1A1&multiline=true&repeat=false&width=1480&height=172&lines=They+snapped+words+over+our+heads%2C;and+they+made+us+put+on+the+white+shirts+worn+by+persons+condemned+to+death."/></a>
 
 
-<p align="right">
-$\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
-<img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
-
 <div align="center">
   <details>
     <summary>𓆩✩𓆪</summary>
@@ -31,9 +27,10 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
   <sub>☁︎⠀𝗼ther friends͟⠀</sub>
   <sub><sub>𝗺el 𝗺ei 𝗺ikyii 𝗶rene 𝗸ev 𝗶zu 𝗵an 𝗵aru 𝗹uc 𝗮oki 𝗸yu 𝗺iko 𝘀exy 𝗹emonii 𝗿ex 𝘃ether 𝘅ene 𝗶nfugue 𝗱r-vanta 𝘀tariyuu</sub></sub>
   
-<td width="50%" valign="top">
+<td width="50%" valign="center">
 <p align="center">
-      <img src="https://github.com/naturalharmoniaa/N/blob/e734903410f2c9b70a1f39a9d7be675a15a63a55/N_BW1.png">
+$\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
+<img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
 
 </td>
 </tr>
