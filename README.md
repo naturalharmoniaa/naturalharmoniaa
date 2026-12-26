@@ -37,7 +37,8 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 
 <td width="50%" valign="center">
 <p align="center">
-<a href="https://naturalharmonia.atabook.org/">
+<p align="center">
+$\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
   
 </td>
