@@ -57,7 +57,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <sub><a href="https://github.com/SPECTERS-PUPPETS">specters puppets</a></sub>
 <sub><a href="https://github.com/THE-TEMPIST">the temptist</a></sub>
 <p align="center">
-$\textcolor{#A9BA48}{\textsf{thank you so much! }}$
+$\textcolor{#FFBAB8}{\textsf{thank you so much! }}$
   
 </td>
 </tr>
