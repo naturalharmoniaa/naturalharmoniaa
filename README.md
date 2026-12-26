@@ -35,7 +35,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/44e10274aa4944e9a12876fd-607.avif">
 
-<td width="10%" valign="center">
+<td width="10%" valign="top">
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
   
@@ -44,6 +44,8 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 </table>
 
 <p align="center">
+<img src="https://user81994.na.imgto.link/public/20261226/68ebb21837be5b43baf4798b-612.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/68ebb21837be5b43baf4798b-612.avif">
 <img src="https://user81994.na.imgto.link/public/20261226/68ebb21837be5b43baf4798b-612.avif">
 
 </td>
