@@ -33,8 +33,6 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
 
 <p align="center">
-<img src="https://user81994.na.imgto.link/public/20261223/2cfb97f745a707c8deb9d288-296.avif">
-
 <sub><a href="https://github.com/casinotown">casino town</a></sub>
 <sub><a href="https://github.com/daggerstruckmage">daggerstruck</a></sub>
 <sub><a href="https://github.com/juminotown">jumino town</a></sub>
