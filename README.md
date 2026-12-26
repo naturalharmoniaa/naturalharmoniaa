@@ -8,7 +8,7 @@
 $\textcolor{#FFA1A1}{\textsf{Fy}}\textcolor{#FFBAB8}{\textsf{od}}\textcolor{#FFECE3}{\textsf{or Dost}}\textcolor{#FFFFFF}{\textsf{oevsky}}$
 
 <p align="right">
-$\textcolor{#FFA1A1}{\textsf{♡ 𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒶𝑛}}\textcolor{#FFFFFF}{\textsf{𝑔𝑒𝑙}}$
+$\textcolor{#FFA1A1}{\textsf{♡⠀ 𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒶𝑛}}\textcolor{#FFFFFF}{\textsf{𝑔𝑒𝑙}}$
 
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/a10ee197d16923ef7d72f8ac-581.avif">
