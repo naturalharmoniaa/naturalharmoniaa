@@ -51,8 +51,14 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <img src="https://user81994.na.imgto.link/public/20261226/d86ff737a582474c07d6dfc7-620.avif">
 
 <p align="center">
+<td width="10%" valign="top">
+<p align="center">
+<img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
+<img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
+<img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
+  
 <td width="45%" align="center" valign="top">
-      <img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
   <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓼𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ 𝓂𝑒𝑛}}\textcolor{#FFFFFF}{\textsf{𝑡𝑖𝑜𝑛𝑠}}$</sub>
   <sub><sub>; $\textcolor{#FFA1A1}{\textsf{𝓬ℎ𝑖}}\textcolor{#FFBAB8}{\textsf{𝑖 𝓴𝑒}}\textcolor{#FFECE3}{\textsf{𝑣 𝓲𝑧𝑢 𝓷𝑎𝑛𝑎 𝔂}}\textcolor{#FFFFFF}{\textsf{𝑢𝑚𝑒}}$</sub></sub>
   
@@ -66,12 +72,6 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/44e10274aa4944e9a12876fd-607.avif">
-
-<td width="10%" valign="top">
-<p align="center">
-<img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
-<img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
-<img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
   
 </td>
 </tr>
