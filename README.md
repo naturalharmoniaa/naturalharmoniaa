@@ -16,5 +16,18 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
 
+<td width="50%" align="center" valign="top">
+      <img src="https://github.com/naturalharmoniaa/N/blob/e734903410f2c9b70a1f39a9d7be675a15a63a55/N_BW2.png">
+  <sub>♡ ⠀𝘀pecial mentions͟ ⠀</sub>
+  <sub><sub>𝗰𝗵iiwara⠀𝗻ana⠀𝘆ume⠀𝘃il</sub></sub>
+  
+  <sub>☁︎⠀𝗼ther friends͟⠀</sub>
+  <sub><sub>𝗺el 𝗺ei 𝗺ikyii 𝗶rene 𝗸ev 𝗶zu 𝗵an 𝗵aru 𝗹uc 𝗮oki 𝗸yu 𝗺iko 𝘀exy 𝗹emonii 𝗿ex 𝘃ether 𝘅ene 𝗶nfugue 𝗱r-vanta 𝘀tariyuu</sub></sub>
+  
+<td width="50%" valign="top">
+<p align="center">
+      <img src="https://github.com/naturalharmoniaa/N/blob/e734903410f2c9b70a1f39a9d7be675a15a63a55/N_BW1.png">
+
+
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/a10ee197d16923ef7d72f8ac-581.avif">
