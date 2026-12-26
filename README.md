@@ -58,7 +58,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <img src="https://user81994.na.imgto.link/public/20261226/d7fb7601154a2e9151241e9c-623.gif">
   
 <td width="45%" align="center" valign="top">
-<img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/94525e88667999bc8d614ced-628.avif">
   <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓼𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ 𝓂𝑒𝑛}}\textcolor{#FFFFFF}{\textsf{𝑡𝑖𝑜𝑛𝑠}}$</sub>
   <sub><sub>; $\textcolor{#FFA1A1}{\textsf{𝓬ℎ𝑖}}\textcolor{#FFBAB8}{\textsf{𝑖 𝓴𝑒}}\textcolor{#FFECE3}{\textsf{𝑣 𝓲𝑧𝑢 𝓷𝑎𝑛𝑎 𝔂}}\textcolor{#FFFFFF}{\textsf{𝑢𝑚𝑒}}$</sub></sub>
   
