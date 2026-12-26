@@ -46,10 +46,10 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 </table>
 
 <p align="center">
-<img src="https://user81994.na.imgto.link/public/20261226/68ebb21837be5b43baf4798b-612.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/d86ff737a582474c07d6dfc7-620.avif">
 
 <p align="center">
-<img src="https://user81994.na.imgto.link/public/20261226/cd06b2119c8da8b7b0170b57-613.avif">
+<img src="https://user81994.na.imgto.link/public/20261226/3a5b2a82ab62aea6dc443a26-619.avif">
 
 </td>
 </tr>
