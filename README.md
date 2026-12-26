@@ -19,7 +19,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 <tr>
       
 <p align="center">
-<td width="50%" align="center" valign="top">
+<td width="40%" align="center" valign="top">
       <img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
   <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓼𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ 𝓂𝑒𝑛}}\textcolor{#FFFFFF}{\textsf{𝑡𝑖𝑜𝑛𝑠}}$</sub>
   <sub><sub>?</sub></sub>
@@ -27,7 +27,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
   <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓸𝑡}}\textcolor{#FFBAB8}{\textsf{ℎ𝑒𝑟}}\textcolor{#FFECE3}{\textsf{ 𝓯𝑟𝑖}}\textcolor{#FFFFFF}{\textsf{𝑒𝑛𝑑𝑠}}$</sub>
   <sub><sub>?</sub></sub>
   
-<td width="50%" valign="center">
+<td width="40%" valign="center">
 <p align="center">
 $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
@@ -35,7 +35,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/44e10274aa4944e9a12876fd-607.avif">
 
-<td width="50%" valign="center">
+<td width="20%" valign="center">
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/6c132d0a72bc52153cc3af8c-618.gif">
   
