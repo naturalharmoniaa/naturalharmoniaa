@@ -24,7 +24,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
   <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{spec}}\textcolor{#FFBAB8}{\textsf{ial}}\textcolor{#FFECE3}{\textsf{ men}}\textcolor{#FFFFFF}{\textsf{tions}}$</sub>
   <sub><sub>𝗰𝗵iiwara⠀𝗻ana⠀𝘆ume⠀𝘃il</sub></sub>
   
-  <sub>☁︎⠀𝗼ther friends͟⠀</sub>
+  <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{ot}}\textcolor{#FFBAB8}{\textsf{her}}\textcolor{#FFECE3}{\textsf{ fri}}\textcolor{#FFFFFF}{\textsf{ends}}$</sub>
   <sub><sub>𝗺el 𝗺ei 𝗺ikyii 𝗶rene 𝗸ev 𝗶zu 𝗵an 𝗵aru 𝗹uc 𝗮oki 𝗸yu 𝗺iko 𝘀exy 𝗹emonii 𝗿ex 𝘃ether 𝘅ene 𝗶nfugue 𝗱r-vanta 𝘀tariyuu</sub></sub>
   
 <td width="50%" valign="center">
