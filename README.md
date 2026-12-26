@@ -45,6 +45,9 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
 </tr>
 </table>
 
+<p align="center">
+<img src="https://user81994.na.imgto.link/public/20261226/68ebb21837be5b43baf4798b-612.avif">
+
 </td>
 </tr>
 </table>
