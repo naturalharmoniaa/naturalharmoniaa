@@ -32,33 +32,6 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}}\textcolor{#FFECE3}{\textsf{𝑒⠀𝒹𝑒}}\textcolor{#FFFFFF}{\textsf{𝑣𝑖𝑙}}$ <a href="https://naturalharmonia.atabook.org/">
 <img src="https://user81994.na.imgto.link/public/20261226/5ab95c19ea40ccf15c06b057-584.avif" width="100">
 
-<p align="center">
-<sub><a href="https://github.com/casinotown">casino town</a></sub>
-<sub><a href="https://github.com/daggerstruckmage">daggerstruck</a></sub>
-<sub><a href="https://github.com/juminotown">jumino town</a></sub>
-<sub><a href="https://github.com/kaotown">kao town</a></sub>
-<sub><a href="https://github.com/Knox-Event">knox event</a></sub>
-<sub><a href="https://github.com/marvelous-pt">marvelous pt</a></sub>
-<sub><a href="https://github.com/music-town">music town</a></sub>
-<sub><a href="https://github.com/piddlesjet">piddles jet</a></sub>
-<sub><a href="https://github.com/Ponyhonors">pony honors</a></sub>
-<sub><a href="https://github.com/PonyTown-collective">pony town collectives</a></sub>
-<sub><a href="https://github.com/pony-town-nominations">pony town nominations</a></sub>
-<sub><a href="https://github.com/Ponytowns-rewards">pt awards</a></sub>
-<sub><a href="https://github.com/pt-everypony">pt everypony</a></sub>
-<sub><a href="https://github.com/pt-fandom">pt fandom</a></sub>
-<sub><a href="https://github.com/pt-fashion">pt fashion</a></sub>
-<sub><a href="https://github.com/pt-hall-of-fans">pt hall of fans</a></sub>
-<sub><a href="https://github.com/pt-heavyfictkin">pt heavy fictkin</a></sub>
-<sub><a href="https://github.com/pt-icon">pt icon</a></sub>
-<sub><a href="https://github.com/pt-pokemon">pt pokémon</a></sub>
-<sub><a href="https://github.com/pts-r0ttingeyes">pt rotting eyes</a></sub>
-<sub><a href="https://github.com/pt-ship-nominations">pt ship nominations</a></sub>
-<sub><a href="https://github.com/SPECTERS-PUPPETS">specters puppets</a></sub>
-<sub><a href="https://github.com/THE-TEMPIST">the temptist</a></sub>
-<p align="center">
-$\textcolor{#FFBAB8}{\textsf{thank you so much! }}$
-  
 </td>
 </tr>
 </table>
