@@ -21,7 +21,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 <p align="center">
 <td width="50%" align="center" valign="top">
       <img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
-  <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{spec}}\textcolor{#FFBAB8}{\textsf{ial}}\textcolor{#FFECE3}{\textsf{ men}}\textcolor{#FFFFFF}{\textsf{tions}}$</sub>
+  <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝑺𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ men}}\textcolor{#FFFFFF}{\textsf{tions}}$</sub>
   <sub><sub>𝗰𝗵iiwara⠀𝗻ana⠀𝘆ume⠀𝘃il</sub></sub>
   
   <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{ot}}\textcolor{#FFBAB8}{\textsf{her}}\textcolor{#FFECE3}{\textsf{ fri}}\textcolor{#FFFFFF}{\textsf{ends}}$</sub>
