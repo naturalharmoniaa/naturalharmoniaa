@@ -14,14 +14,14 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 
 <div align="center">
   <details>
-    <summary>𓆩✩𓆪</summary>
+    <summary>$\textcolor{#FFECE3}{\textsf{𓆩✩𓆪}}$</summary>
 <table>
 <tr>
       
 <p align="center">
 <td width="50%" align="center" valign="top">
       <img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
-  <sub>♡ ⠀𝘀pecial mentions͟ ⠀</sub>
+  <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀𝘀pecial mentions͟ ⠀}}$</sub>
   <sub><sub>𝗰𝗵iiwara⠀𝗻ana⠀𝘆ume⠀𝘃il</sub></sub>
   
   <sub>☁︎⠀𝗼ther friends͟⠀</sub>
