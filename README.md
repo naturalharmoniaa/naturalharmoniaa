@@ -22,10 +22,10 @@ $\textcolor{#FFA1A1}{\textsf{𝓕𝑦}}\textcolor{#FFBAB8}{\textsf{𝑜𝑑}}\te
 <td width="45%" align="center" valign="top">
       <img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
   <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓼𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ 𝓂𝑒𝑛}}\textcolor{#FFFFFF}{\textsf{𝑡𝑖𝑜𝑛𝑠}}$</sub>
-  <sub><sub>chii kev izu nana yume</sub></sub>
+  <sub><sub>; chii kev izu nana yume</sub></sub>
   
   <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓸𝑡}}\textcolor{#FFBAB8}{\textsf{ℎ𝑒𝑟}}\textcolor{#FFECE3}{\textsf{ 𝓯𝑟𝑖}}\textcolor{#FFFFFF}{\textsf{𝑒𝑛𝑑𝑠}}$</sub>
-  <sub><sub>mikyii haru kenny aoki irene mei kyu miko rex luc lemonii vil xene infugue dr-vanta stariyuu</sub></sub>
+  <sub><sub>; mikyii haru kenny aoki irene mei kyu miko rex luc lemonii vil xene infugue dr-vanta stariyuu</sub></sub>
   
 <td width="45%" valign="center">
 <p align="center">
