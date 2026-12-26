@@ -24,7 +24,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
       
 <p align="center">
 <td width="50%" align="center" valign="top">
-      <img src="https://github.com/naturalharmoniaa/N/blob/e734903410f2c9b70a1f39a9d7be675a15a63a55/N_BW2.png">
+      <img src="https://user81994.na.imgto.link/public/20261226/ba496275830214e0f49ccad1-601.avif">
   <sub>♡ ⠀𝘀pecial mentions͟ ⠀</sub>
   <sub><sub>𝗰𝗵iiwara⠀𝗻ana⠀𝘆ume⠀𝘃il</sub></sub>
   
