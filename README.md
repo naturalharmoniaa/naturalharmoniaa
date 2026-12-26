@@ -59,11 +59,7 @@ $\textcolor{#FFA1A1}{\textsf{𝓁𝑖}}\textcolor{#FFBAB8}{\textsf{𝑡𝑡𝑙}
   
 <td width="45%" align="center" valign="top">
 <img src="https://user81994.na.imgto.link/public/20261226/94525e88667999bc8d614ced-628.avif">
-  <sub>$\textcolor{#FFECE3}{\textsf{♡ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓼𝑝𝑒𝑐}}\textcolor{#FFBAB8}{\textsf{𝑖𝑎𝑙}}\textcolor{#FFECE3}{\textsf{ 𝓂𝑒𝑛}}\textcolor{#FFFFFF}{\textsf{𝑡𝑖𝑜𝑛𝑠}}$</sub>
-  <sub><sub>; $\textcolor{#FFA1A1}{\textsf{𝓬ℎ𝑖}}\textcolor{#FFBAB8}{\textsf{𝑖 𝓴𝑒}}\textcolor{#FFECE3}{\textsf{𝑣 𝓲𝑧𝑢 𝓷𝑎𝑛𝑎 𝔂}}\textcolor{#FFFFFF}{\textsf{𝑢𝑚𝑒}}$</sub></sub>
-  
-  <sub>$\textcolor{#FFECE3}{\textsf{☁︎ ⠀}}$ $\textcolor{#FFA1A1}{\textsf{𝓸𝑡}}\textcolor{#FFBAB8}{\textsf{ℎ𝑒𝑟}}\textcolor{#FFECE3}{\textsf{ 𝓯𝑟𝑖}}\textcolor{#FFFFFF}{\textsf{𝑒𝑛𝑑𝑠}}$</sub>
-  <sub><sub>; $\textcolor{#FFA1A1}{\textsf{𝑚𝑖𝑘𝑦𝑖𝑖 ℎ}}\textcolor{#FFBAB8}{\textsf{𝑎𝑟𝑢 𝑘𝑒𝑛𝑛𝑦 𝑎𝑜}}\textcolor{#FFECE3}{\textsf{𝑘𝑖 𝑖𝑟𝑒𝑛𝑒 𝑚𝑒𝑖 𝑘𝑦𝑢 𝑚𝑖𝑘𝑜 𝑟𝑒𝑥 𝑙𝑢𝑐 𝑙𝑒𝑚𝑜}}\textcolor{#FFFFFF}{\textsf{𝑛𝑖𝑖 𝑣𝑖𝑙 𝑥𝑒𝑛𝑒 𝑖𝑛𝑓𝑢𝑔𝑢𝑒 𝑑𝑟-𝑣𝑎𝑛𝑡𝑎 𝑠𝑡𝑎𝑟𝑖𝑦𝑢𝑢}}$ </sub></sub>
+
   
 <td width="45%" valign="center">
 <p align="center">
