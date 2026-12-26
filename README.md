@@ -5,7 +5,7 @@
 <a href="https://hits.sh/github.com/haidaware/hits/">
 <img src="https://hits.sh/github.com/naturalharmoniaa/hits.svg?style=flat-square&label=%EA%94%AB&extracount=2106&color=FFFFFF&labelColor=FFA1A1"/></a>
 
-$\textcolor{#FFA1A1}{\textsf{Fy}}$\textcolor{#FFA8A4}{\textsf{od}}\textcolor{#FFECE3}{\textsf{or Dost}}\textcolor{#FFFFFF}{\textsf{oevsky}}$
+$\textcolor{#FFA1A1}{\textsf{Fy}}\textcolor{#FFBAB8}{\textsf{od}}\textcolor{#FFECE3}{\textsf{or Dost}}\textcolor{#FFFFFF}{\textsf{oevsky}}$
 
 <p align="center">
 <img src="https://user81994.na.imgto.link/public/20261226/a10ee197d16923ef7d72f8ac-581.avif">
