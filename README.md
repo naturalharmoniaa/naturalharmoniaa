@@ -6,6 +6,9 @@
 <img src="https://hits.sh/github.com/naturalharmoniaa/hits.svg?style=flat-square&label=%EA%94%AB&extracount=2106&color=FFFFFF&labelColor=FFA1A1"/></a>
 
 <p align="center">
+<sub>edited by my twin <a href="https://github.com/izulation">izu</a></sub>
+
+<p align="center">
 <img src="https://user89482.na.imgto.link/public/20261230/662326bb9ecf78ed82f37027-805.avif">
 <img src="https://user89482.na.imgto.link/public/20261230/a19c90cc0422cfde206a6c62-806.avif">
 
